@@ -2,67 +2,149 @@
 
 ## Enrollment, Access, and Spatial Distribution
 
-A descriptive analysis of program enrollment records and preliminary provider and parent survey findings.
+*A descriptive analysis of program enrollment records and preliminary provider and parent survey findings.*
 
 **Research team:** Assem Kalkamanova, Daliya Kaskirbayeva, Shayakhmet Tokubayev, with Rizabek Alimbekov and Zhamilya Mukhametseit (student research assistants).
 
 **Institution:** International School of Economics, Maqsut Narikbayev University (MNU).
 
+**Research centers:** Center for Global and Regional Governance (CEGREG) and Center for Economic Research (CER).
+
+**Report date:** September 2026.
+
 ## Research Overview
 
-This study provides an independent assessment of Astana's unified voucher program for children's extracurricular education, examining enrollment patterns, access, equity, service quality, and the spatial distribution of providers.
+This research examines Astana's unified voucher program for children's extracurricular education. The assessment considers four dimensions of program performance: reach, accessibility, equity, and quality.
+
+The study is an initial diagnostic and implementation assessment rather than a final evaluation. Its findings describe observed patterns and implementation challenges, not causal effects of the program.
 
 ## Data and Methodology
 
-The analysis uses an administrative extract from QOSYMSHA.KZ as of 19 January 2026, containing 46,436 enrollment records across 619 providers and 124 activity types. Each record represents a child's enrollment in one activity, rather than a unique child. Preliminary online surveys of providers and parents complement the administrative analysis.
+The analysis draws on two sources:
+
+1. An administrative extract from the QOSYMSHA.KZ platform, provided by Qosymsha LLP, as of 19 January 2026.
+2. Two preliminary online surveys conducted in 2026, covering extracurricular education providers and parents of enrolled children.
+
+The administrative dataset contains:
+
+- **46,436 enrollment records**
+- **619 providers**
+- **124 activity types**
+- **46,363 records with a resolvable enrollment date**
+
+Each record represents one child's enrollment in one activity, rather than a unique child. The dataset includes enrollment dates, children's ages, activity types, and provider information.
+
+The provider survey received responses from 32 of 593 listed providers. Both surveys are preliminary and self-selected rather than statistically representative.
 
 ## Key Findings
 
-- Enrollment is concentrated among primary- and middle-school-age children, particularly ages 9–11.
-- Sport accounts for approximately 29% of enrollment records.
-- Chess and painting/drawing together represent approximately 31% of enrollments.
-- Only 0.8% of records correspond to explicitly disability-adapted sections.
-- Provider locations are concentrated around central Astana, with limited provision in many outlying residential areas.
-- Preliminary surveys identify platform usability and voucher waiting times as important operational concerns.
+### Enrollment and Age Distribution
+
+Participation is concentrated among primary- and middle-school-age children. Ages 9–11 account for over one-third of enrollment records, while participation declines sharply after age 13.
+
+### Activity Distribution
+
+Sport is the largest activity domain, accounting for approximately 29% of enrollments.
+
+Chess and painting/drawing together represent approximately 31% of all enrollment records, exceeding the combined total of the next twelve activities.
+
+### Disability-Adapted Activities
+
+Only 361 records (0.8%) correspond to explicitly disability-adapted sections. This measure does not capture children with disabilities participating in mainstream activities.
+
+### Geographic Distribution
+
+Provider locations are concentrated around central Astana. Approximately 90% of geocoded enrollment lies within 6 km of the city center.
+
+Enrollment records per 100 resident children aged 2–17 range from 7.6 in Almaty district to 14.7 in Sarayshyk, compared with a citywide average of 9.4.
+
+The principal geographic contrast is between central and outlying residential areas rather than between districts as a whole.
+
+### Provider Market
+
+The provider market is highly dispersed. No single provider accounts for more than 1.4% of enrollment records, and the Herfindahl–Hirschman Index is 41.
+
+### Provider and Parent Surveys
+
+Preliminary survey responses indicate generally high satisfaction with service quality.
+
+However, providers and parents identify recurring operational concerns related to the usability of the QOSYMSHA.KZ platform, voucher issuance delays, and long queues.
 
 ## Research Figures
 
-The following figures present visual evidence from the research report. Interpretations should be read alongside the methodology and limitations described above.
+The following figures are reproduced from the research report.
 
-![Research figure 1](figures/figure_01.png)
+**Figure 1. Monthly count of enrollment records by original enrollment date, June 2021–January 2026** (46,363 records with a resolvable enrollment date; excludes one row dated 2014, likely a data-entry artifact).
 
-![Research figure 2](figures/figure_02.png)
+![Figure 1](figures/figure_01.png)
 
-![Research figure 3](figures/figure_03.png)
+**Figure 2. Distribution of enrolled children's current age (as of 19 January 2026).**
 
-![Research figure 4](figures/figure_04.png)
+![Figure 2](figures/figure_02.png)
 
-![Research figure 5](figures/figure_05.png)
+**Figure 3. Enrollment records by activity domain** (“Other” — 70 records, 0.2% — omitted from the chart for scale).
 
-![Research figure 6](figures/figure_06.png)
+![Figure 3](figures/figure_03.png)
 
-![Research figure 7](figures/figure_07.png)
+**Figure 4. The 15 most-enrolled activities out of 124 distinct types on offer.**
 
-![Research figure 8](figures/figure_08.png)
+![Figure 4](figures/figure_04.png)
 
-![Research figure 9](figures/figure_09.png)
+**Figure 5. Screenshot of the companion interactive map: geocoded providers within current district boundaries.** Each circle is one provider, colored by district and sized by its number of enrollment records; faint circles are providers known only by district and placed at a random point within it. The black ring marks the Baiterek monument.
+
+![Figure 5](figures/figure_05.png)
+
+**Figure 6. Enrollment records by district among geocoded providers, from a point-in-polygon spatial join against current boundaries of all six districts.**
+
+![Figure 6](figures/figure_06.png)
+
+**Figure 7. Enrollment records (ages 2–17, geocoded by provider location) per 100 resident children of the same age (by district of residence), against Astana city statistics for population at the start of 2026.**
+
+![Figure 7](figures/figure_07.png)
+
+**Figure 8. Geocoded enrollment records by straight-line distance band from the city center.** Astana's built-up area extends roughly 10–15 km from this point in most directions, so the 6–8 km and 8–10 km bands already reach well past the historic core.
+
+![Figure 8](figures/figure_08.png)
+
+**Figure 9. Cumulative share of enrollments by providers, ranked from largest to smallest** (dashed line = perfectly equal distribution).
+
+![Figure 9](figures/figure_09.png)
 
 ## Interactive Map
 
-Explore the publicly accessible map of extracurricular education providers in Astana:
+A publicly accessible interactive map accompanies the research report.
 
-https://cegreg-cer.github.io/Astana-providers-map/
+**[Explore the Interactive Map of Extracurricular Education Providers in Astana](https://cegreg-cer.github.io/Astana-providers-map/)**
 
-Provider locations are approximate and should not be interpreted as exact building addresses.
+The map displays geocoded providers individually, color-coded by activity domain, with marker rings distinguishing street-level locations from approximate district-level placements.
+
+Of the 619 providers, 584 (94%) were mapped. Provider locations are approximate and should not be interpreted as exact building addresses.
 
 ## Data Availability
 
-The raw data underlying this analysis are not publicly available due to access restrictions imposed by the data provider.
+**The raw data underlying this analysis are not publicly available due to access restrictions imposed by the data provider.**
 
 ## Limitations
 
-The findings are descriptive and should not be interpreted as causal estimates. Enrollment records do not identify unique children; provider locations do not indicate children's residential locations; and the preliminary surveys are not representative.
+The findings should be interpreted in light of the following limitations:
+
+- Enrollment records represent child–activity pairs, not unique children.
+- Enrollment dates may reflect administrative registration or data-migration events rather than new participation.
+- The dataset is a snapshot as of 19 January 2026, not a complete historical register.
+- Geographic indicators are based on provider locations rather than children's residential addresses.
+- The dataset does not cover unsuccessful applicants, children waiting for vouchers, or eligible non-participants.
+- Disability-adapted activity labels do not capture all participation by children with disabilities.
+- Provider and parent surveys are preliminary, self-selected, and not statistically representative.
+- The available data do not permit estimation of causal program impacts, unmet demand, or cost-effectiveness.
+
+## Research Report
+
+The complete research report is available in this repository:
+
+[Astana Voucher Research Report](Astana_Voucher_Research_Report.docx)
 
 ## Project Status
 
-Research repository under preparation. The repository will remain private until the project is finalised and approved for publication.
+This repository is under preparation and will remain private until the project has been finalised and approved for publication.
+
+The companion interactive map remains publicly accessible.
