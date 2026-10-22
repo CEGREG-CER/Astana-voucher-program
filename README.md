@@ -12,6 +12,19 @@
 
 **Report date:** September 2026.
 
+## Table of Contents
+
+- [Research Overview](#research-overview)
+- [Data and Methodology](#data-and-methodology)
+- [Key Findings](#key-findings)
+- [Research Figures](#research-figures)
+- [Interactive Map](#interactive-map)
+- [Source Code](#source-code)
+- [Data Availability](#data-availability)
+- [Limitations](#limitations)
+- [Research Report](#research-report)
+- [Project Status](#project-status)
+
 ## Research Overview
 
 This research examines Astana's unified voucher program for children's extracurricular education. The assessment considers four dimensions of program performance: reach, accessibility, equity, and quality.
