@@ -25,6 +25,28 @@ The analysis uses an administrative extract from QOSYMSHA.KZ as of 19 January 20
 - Provider locations are concentrated around central Astana, with limited provision in many outlying residential areas.
 - Preliminary surveys identify platform usability and voucher waiting times as important operational concerns.
 
+## Research Figures
+
+The following figures present visual evidence from the research report. Interpretations should be read alongside the methodology and limitations described above.
+
+![Research figure 1](figures/figure_01.png)
+
+![Research figure 2](figures/figure_02.png)
+
+![Research figure 3](figures/figure_03.png)
+
+![Research figure 4](figures/figure_04.png)
+
+![Research figure 5](figures/figure_05.png)
+
+![Research figure 6](figures/figure_06.png)
+
+![Research figure 7](figures/figure_07.png)
+
+![Research figure 8](figures/figure_08.png)
+
+![Research figure 9](figures/figure_09.png)
+
 ## Interactive Map
 
 Explore the publicly accessible map of extracurricular education providers in Astana:
