@@ -17,6 +17,7 @@
 - [Research Overview](#research-overview)
 - [Data and Methodology](#data-and-methodology)
 - [Key Findings](#key-findings)
+- [Research Tables](#research-tables)
 - [Research Figures](#research-figures)
 - [Interactive Map](#interactive-map)
 - [Source Code](#source-code)
@@ -82,6 +83,59 @@ The provider market is highly dispersed. No single provider accounts for more th
 Preliminary survey responses indicate generally high satisfaction with service quality.
 
 However, providers and parents identify recurring operational concerns related to the usability of the QOSYMSHA.KZ platform, voucher issuance delays, and long queues.
+
+
+## Research Tables
+
+The following tables present selected geographic and activity-distribution indicators from the research report. Enrollment records represent child–activity pairs rather than unique children.
+
+### Table 1. Provider and Enrollment Indicators by District
+
+Provider and enrollment indicators under current district boundaries, ordered by enrollment records per 100 resident children.
+
+| District | Providers | Records | Share of records | Children aged 2–17 | Records per 100 children | Providers per 10,000 children | Records per provider |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Sarayshyk | 60 | 5,474 | 11.9% | 37,181 | 14.7 | 16.1 | 91 |
+| Baikonyr | 76 | 5,369 | 11.7% | 46,030 | 11.6 | 16.5 | 71 |
+| Nura | 121 | 8,872 | 19.3% | 94,057 | 9.4 | 12.9 | 73 |
+| Saryarka | 103 | 8,837 | 19.2% | 97,428 | 9.0 | 10.6 | 86 |
+| Yessil | 111 | 8,900 | 19.3% | 101,330 | 8.8 | 11.0 | 80 |
+| Almaty | 113 | 8,579 | 18.6% | 112,189 | 7.6 | 10.1 | 76 |
+| **City** | **584** | **46,031** | **100%** | **488,215** | **9.4** | **12.0** | **79** |
+
+**Note:** Records per 100 children use enrollment records for ages 2–17; population is the resident child population aged 2–17 at the start of 2026. Enrollment records are geocoded by provider location, while population is measured by district of residence. These ratios are not district-specific participation rates.
+
+### Table 2. Enrollment in Outlying Areas
+
+Share of each district's street-located enrollment records found in its outlying areas.
+
+| District | Outlying area | Share of district's geocoded enrollment |
+|---|---|---:|
+| Yessil | South of the Expo area (south of about 51.07°N) | 0.2% |
+| Almaty | East of about 71.55°E | 0.3% |
+| Sarayshyk | East of about 71.55°E | 0.0% |
+| Saryarka | West of about 71.33°E | 1.4% |
+| Baikonyr | North of about 51.19°N | 1.5% |
+| Nura | Western half (west of about 71.37°E) | 23.1% |
+
+**Note:** Area cut-offs are approximate and are used for description only.
+
+### Table 4. Activity Distribution by District
+
+Share of each district's geocoded enrollment by the provider's main activity domain (%).
+
+| District | Sport | Dance | Visual arts | STEM & languages | Music | Performing arts |
+|---|---:|---:|---:|---:|---:|---:|
+| City (all districts) | 30 | 21 | 22 | 17 | 9 | 1 |
+| Yessil | 23 | 22 | 24 | 23 | 6 | 1 |
+| Nura | 26 | 28 | 23 | 17 | 6 | 0 |
+| Saryarka | 48 | 18 | 20 | 10 | 5 | 0 |
+| Almaty | 24 | 19 | 18 | 20 | 18 | 0 |
+| Sarayshyk | 25 | 24 | 24 | 16 | 11 | 1 |
+| Baikonyr | 30 | 13 | 21 | 19 | 12 | 4 |
+
+**Note:** Each provider is counted under its main activity domain only. These shares indicate tendencies rather than exact proportions.
+
 
 ## Research Figures
 
