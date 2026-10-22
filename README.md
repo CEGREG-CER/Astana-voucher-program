@@ -120,6 +120,16 @@ The map displays geocoded providers individually, color-coded by activity domain
 
 Of the 619 providers, 584 (94%) were mapped. Provider locations are approximate and should not be interpreted as exact building addresses.
 
+## Source Code
+
+The R script used to generate the companion interactive map is available in this repository:
+
+[View R Map Script](code/astana_map.R)
+
+The script generates an interactive map of extracurricular education providers using Leaflet and OpenStreetMap.
+
+The provider-level input datasets required to rebuild the map are not included due to data access restrictions imposed by the data provider.
+
 ## Data Availability
 
 **The raw data underlying this analysis are not publicly available due to access restrictions imposed by the data provider.**
