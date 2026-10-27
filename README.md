@@ -24,6 +24,7 @@
 - [Data Availability](#data-availability)
 - [Limitations](#limitations)
 - [Research Report](#research-report)
+- [Citation](#citation)
 - [Project Status](#project-status)
 
 ## Research Overview
@@ -219,6 +220,20 @@ The findings should be interpreted in light of the following limitations:
 The complete research report is available in this repository:
 
 [Astana Voucher Research Report](Astana_Voucher_Research_Report.docx)
+
+## Citation
+
+If you use this repository in your research, please cite it as follows:
+
+Kalkamanova, A., Kaskirbayeva, D., & Tokubayev, S. (2026).
+*Astana's Unified State Order for Extracurricular Education:
+Enrollment, Access, and Spatial Distribution* [Research materials and code].
+GitHub.
+
+https://github.com/CEGREG-CER/Astana-voucher-program
+
+Citation metadata are also available in the
+[CITATION.cff](CITATION.cff) file.
 
 ## Project Status
 
