@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this repository in your research, please cite it using the metadata below."
+type: software
+
+title: "Astana's Unified State Order for Extracurricular Education: Enrollment, Access, and Spatial Distribution"
+
+authors:
+  - family-names: Kalkamanova
+    given-names: Assem
+
+  - family-names: Kaskirbayeva
+    given-names: Daliya
+    orcid: "https://orcid.org/0000-0002-4221-589X"
+
+  - family-names: Tokubayev
+    given-names: Shayakhmet
+
+repository-code: "https://github.com/CEGREG-CER/Astana-voucher-program"
+
+abstract: >-
+  Research on enrollment, access, and spatial distribution
+  in Astana's unified state order for extracurricular education.
+
+keywords:
+  - extracurricular education
+  - Astana
+  - education policy
+  - enrollment
+  - spatial analysis
+  - Kazakhstan
+
