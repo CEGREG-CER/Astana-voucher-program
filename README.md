@@ -24,6 +24,7 @@
 - [Data Availability](#data-availability)
 - [Limitations](#limitations)
 - [Research Report](#research-report)
+- [Authors and Research Profiles](#authors-and-research-profiles)
 - [Citation](#citation)
 - [Project Status](#project-status)
 
@@ -217,9 +218,26 @@ The findings should be interpreted in light of the following limitations:
 
 ## Research Report
 
-The complete research report is available in this repository:
+The research report will be available once published on the MIND website.
 
-[Astana Voucher Research Report](Astana_Voucher_Research_Report.docx)
+**Report link:** [To be updated]
+
+## Authors and Research Profiles
+
+### Daliya Kaskirbayeva
+**International School of Economics, Maqsut Narikbayev University**
+
+- [ORCID](https://orcid.org/0000-0002-4221-589X)
+- [Google Scholar](https://scholar.google.com/citations?user=qAts4LAAAAAJ&hl=en)
+- [GitHub](https://github.com/Kaskirbayeva)
+
+### Shayakhmet Tokubayev
+**Assistant Professor, International School of Economics, Maqsut Narikbayev University**  
+**Researcher, CEGREG**
+
+- [ORCID](https://orcid.org/0009-0006-2187-8578)
+- Web of Science ResearcherID: IRZ-9327-2023
+- Scopus Author ID: 60141252900
 
 ## Citation
 
