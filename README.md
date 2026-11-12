@@ -224,6 +224,12 @@ The research report will be available once published on the MIND website.
 
 ## Authors and Research Profiles
 
+### Assem Kalkamanova
+**International School of Economics, Maqsut Narikbayev University**
+
+- [ORCID](https://orcid.org/0000-0003-4030-6701)
+- [Google Scholar](https://scholar.google.com/citations?user=a5jOpD0AAAAJ&hl=en&oi=ao)
+
 ### Daliya Kaskirbayeva
 **International School of Economics, Maqsut Narikbayev University**
 
