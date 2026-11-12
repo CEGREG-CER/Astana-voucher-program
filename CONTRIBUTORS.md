@@ -21,7 +21,10 @@
 ## Research Assistants
 
 **Rizabek Alimbekov**
-- Research assistance
+- Data curation
+- Software
+- Validation
 
 **Zhamilya Mukhametseit**
-- Research assistance
+- Data checking
+- Data completion
